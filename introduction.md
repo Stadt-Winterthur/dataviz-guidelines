@@ -1,4 +1,4 @@
->Diese Leitlinien zur Datenvisualisierung haben das Ziel, alle Visualisierungen, die von der Stadt Winterthur erstellt werden, in Einklang zu bringen, unabhängig von dem Kanal, über den sie verbreitet werden.
+>Diese Leitlinien zur Datenvisualisierung haben das Ziel, alle **Datenvisualisierungen**, die von der Stadt Winterthur erstellt werden, in Einklang zu bringen, unabhängig von dem Kanal, über den sie verbreitet werden.
 
 >Die Informationen oder Botschaften, die durch diese Visualisierungen vermittelt werden, müssen auf den ersten Blick verständlich sein. Die **Lesbarkeit** steht daher im Zentrum der Gestaltung von Visualisierungen.
 
