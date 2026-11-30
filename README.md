@@ -1,34 +1,35 @@
-# Data Visualization Guidelines Stadt Winterthur
+# Leitlinien zur Datenvisualisierung der Stadt Winterthur
 
-This template repository allows you to quickly get started with Catalog and publish your product documentation.
+Diese Leitlinien zur Datenvisualisierung haben das Ziel, alle **Datenvisualisierungen**, die von der Stadt Winterthur erstellt werden, in Einklang zu bringen, unabhängig von dem Kanal, über den sie verbreitet werden.
 
-## How-To
+Die Informationen oder Botschaften, die durch diese Visualisierungen vermittelt werden, müssen auf den ersten Blick verständlich sein. Die **Lesbarkeit** steht daher im Zentrum der Gestaltung von Visualisierungen.
 
-In order to use it, click the "Use this template" button on the top right of this [Github repo page](https://github.com/interactivethings/catalog-template). This will prompt you for a new repo name and allow you to create a new Catalog repository for storing your documentation.
+Es ist ebenso wichtig, dass die von der Stadt Winterthur erstellten Visualisierungen eine **einheitliche Corporate Identity** aufweisen und sofort erkennbar sind.
 
-Once created, clone the repository to your local machine. Start adding your Markdown documentation files to the [./pages](./pages/) directory and edit the [index.html](./index.html) file to create the desired navigation structure (see the comments within the file for where and how).
+Es wird darauf geachtet, dass sowohl statische als auch interaktive Visualisierungen ein gemeinsames Designkonzept verfolgen.
 
-This template repository contains a number of sample files and static resources (e.g. images) which you can use as a reference. These can be deleted when no longer needed.
+Die Visualisierungen der Stadt Winterthur sind für ein breites Publikum konzipiert und sollen daher für **die gesamte Bevölkerung zugänglich** sein. Die Leitlinien entsprechen daher den **[Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/)**.
 
-Test your Catalog by running Live Server from Visual Studio Code as explained below.
+Die Stadt Winterthur verbreitet statistische Informationen mithilfe von Visualisierungen über verschiedene Kommunikationskanäle wie Printpublikationen, das Web, Mobile-Plattformen und soziale Medien. Daher ist es wichtig, dass die Visualisierungen wiederverwendbar und medienübergreifend einsetzbar sind.
 
-## Development
+## Technische Beschreibung
 
-### If you have node and npm installed
+Die Leitlinien sind eine statische Website, gebaut mit [Catalog](https://www.catalog.style/). Es braucht keine Build-Werkzeuge.
 
-Run this in a terminal:
+- Inhalte als Markdown-Dateien im Ordner [./pages](./pages/)
+- Navigation in [index.html](./index.html) (siehe Kommentare in der Datei)
+- Bilder und weitere Dateien im Ordner [./static](./static/)
+
+### Lokal anzeigen
+
+Mit Node und npm im Terminal:
 
 ```
 npx serve
 ```
 
-### If you're in Visual Studio Code
+Oder in Visual Studio Code: Erweiterung [Live Server](https://marketplace.visualstudio.com/items?itemName=yandeu.five-server) installieren und unten rechts in der Statusleiste auf «Go live» klicken.
 
-VS Code should recommend a [live server extension](https://marketplace.visualstudio.com/items?itemName=yandeu.five-server). Install it, then press "Go live" in the status bar on the bottom right.
+### Veröffentlichen
 
-## Deployment
-
-This catalog is implemented as a static website (no build tools required). To deploy it copy all the files in this folder to a web server.
-
-Interactive Things hosts a password-protected preview version on [Netlify](https://www.netlify.com/): 
-[https://data-visualization-winterthur-docs.interactivethings.io](https://data-visualization-winterthur-docs.interactivethings.io)
+Alle Dateien dieses Ordners auf einen Webserver kopieren. Das Repo kann auch über GitHub Pages veröffentlicht werden (die Datei `.nojekyll` sorgt dafür, dass die Markdown-Dateien unverändert ausgeliefert werden).
