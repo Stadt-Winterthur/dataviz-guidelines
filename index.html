@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  class="no-js no-ie"
+  itemscope
+  itemtype="http://schema.org/WebPage"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!-- Don't forget to update your title ;) -->
+    <title>Stadt Winterthur - Leitlinien Datenvisualisierung</title>
+
+    <!-- To use the React Specimen you need Babel Standalone -->
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+
+    <!-- Use the development version to get helpful errors in your console -->
+    <!-- <script src="https://unpkg.com/catalog@3/dist/catalog-standalone.development.js"></script> -->
+
+    <!-- Use the minified production version to get optimal performance -->
+    <script src="https://unpkg.com/catalog@3/dist/catalog-standalone.min.js"></script>
+
+    <!-- Font -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Roboto:300,500"
+    />
+  </head>
+
+  <body>
+    <div id="catalog"></div>
+
+    <script>
+      let currentpath = window.document.location.pathname;
+      let path = currentpath.split("/");
+      path.pop();
+      currentpath = path.join("/");
+
+      /* ------------------------------------------------------------------------
+       *
+       *  The structure below contains the definition of the navigation and
+       *  TOC for your Catalog. Add titles and links to the Markdown pages you
+       *  have created within the ./pages folder. Here, you can also change
+       *  basic theming elements, e.g. colours and fonts.
+       *
+       *  The examples provided below should give you a good starting point.
+       *  They also demonstrate how to nest content.
+       *
+       ** -------------------------------------------------------------------- */
+      Catalog.render(
+        {
+          title: "Stadt Winterthur - Leitlinien Datenvisualisierung",
+          publicUrl: currentpath + "/static",
+          pages: [
+            {
+              path: "/",
+              title: "Einleitung",
+              src: "introduction.md",
+            },
+            {
+              title: "Farben",
+              pages: [
+                {
+                  path: "colors-introduction",
+                  title: "Einleitung",
+                  src: "pages/colors/colors-introduction.md",
+                },
+                {
+                  path: "corporate-colors",
+                  title: "Corporate Farben",
+                  src: "pages/colors/corporate-colors.md",
+                },
+                {
+                  path: "qualitative-colors",
+                  title: "Kategorische Farbpalette",
+                  src: "pages/colors/qualitative-colors.md",
+                },
+                {
+                  path: "sequential-colors",
+                  title: "Sequentielle Farbpalette",
+                  src: "pages/colors/sequential-colors.md",
+                },
+                {
+                  path: "diverging-colors",
+                  title: "Divergierende Farbpalette",
+                  src: "pages/colors/diverging-colors.md",
+                },
+              ],
+            },
+            {
+              title: "Visualisierungstypen",
+              pages: [
+                {
+                  path: "charts-introduction",
+                  title: "Einleitung",
+                  src: "pages/viz-type/viz-type-introduction.md",
+                },
+                {
+                  path: "bar-chart",
+                  title: "Balkendiagramm",
+                  src: "pages/viz-type/bar-chart.md",
+                },
+                {
+                  path: "column-chart",
+                  title: "Säulendiagramm",
+                  src: "pages/viz-type/column-chart.md",
+                },
+                {
+                  path: "area-chart",
+                  title: "Flächendiagramm",
+                  src: "pages/viz-type/area-chart.md",
+                },
+                {
+                  path: "line-chart",
+                  title: "Liniendiagramm",
+                  src: "pages/viz-type/line-chart.md",
+                },
+                {
+                  path: "pie-chart",
+                  title: "Kuchendiagramm",
+                  src: "pages/viz-type/pie-chart.md",
+                },
+                {
+                  path: "maps",
+                  title: "Karten",
+                  src: "pages/viz-type/maps.md",
+                },
+                {
+                  path: "scatterplot",
+                  title: "Streudiagramm",
+                  src: "pages/viz-type/scatterplot.md",
+                },
+                {
+                  path: "treemap",
+                  title: "Baumdiagramm",
+                  src: "pages/viz-type/treemap.md",
+                },
+                {
+                  path: "boxplot",
+                  title: "Boxplot",
+                  src: "pages/viz-type/boxplot.md",
+                },
+                {
+                  path: "gridplot",
+                  title: "Rasterdiagramm",
+                  src: "pages/viz-type/gridplot.md",
+                },
+                {
+                  path: "heatmap",
+                  title: "Heatmap",
+                  src: "pages/viz-type/heatmap.md",
+                },
+                {
+                  path: "radar-chart",
+                  title: "Radardiagramm",
+                  src: "pages/viz-type/radar-chart.md",
+                },
+                {
+                  path: "butterfly-chart",
+                  title: "Tornadodiagramm",
+                  src: "pages/viz-type/butterfly-chart.md",
+                },
+                {
+                  path: "lollipop-chart",
+                  title: "Lollipopdiagramm",
+                  src: "pages/viz-type/lollipop-chart.md",
+                },
+              ],
+            },
+            {
+              title: "Layout Anatomie",
+              pages: [
+                {
+                  path: "anatomy-introduction",
+                  title: "Einleitung",
+                  src: "pages/anatomie/anatomy-introduction.md",
+                },
+                {
+                  path: "typography",
+                  title: "Typographie",
+                  src: "pages/anatomie/typography.md",
+                },
+                {
+                  path: "gridlines",
+                  title: "Rasterlinien und Achsen",
+                  src: "pages/anatomie/gridlines-axes.md",
+                },
+                {
+                  path: "legends",
+                  title: "Legenden",
+                  src: "pages/anatomie/legends.md",
+                },
+                {
+                  path: "values",
+                  title: "Daten",
+                  src: "pages/anatomie/values.md",
+                },
+                {
+                  path: "transparency",
+                  title: "Ausnahmen",
+                  src: "pages/anatomie/transparency.md",
+                },
+              ],
+            },
+          ],
+          theme: {
+            // For more information, see https://docs.catalog.style/configuration/theming
+            fontFamily: "'Roboto', sans-serif",
+            fontHeading: "'Roboto', sans-serif",
+            baseFontSize: "14",
+            textColor: "#000",
+            linkColor: "#FF1900",
+            // codeColor: "",
+            // lightColor: "",
+            pageHeadingBackground: "#FF1900",
+            // pageHeadingTextColor: "",
+            // navBarBackground: "",
+            navBarTextColor: "#000",
+            brandColor: "#000",
+            sidebarColorText: "#000",
+            sidebarColorTextActive: "#FF1900",
+            sidebarColorHeading: "#000",
+            // sidebarColorLine: "",
+          },
+        },
+        document.getElementById("catalog")
+      );
+    </script>
+  </body>
+</html>
