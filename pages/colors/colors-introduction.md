@@ -5,7 +5,7 @@
 >Um die Anwendung von Farben zu erleichtern, sind die neuen Farbpaletten in die folgenden Gruppen unterteilt:
 
 # [Corporate Farben](/corporate-colors)
-Für bestimmte Elemente wie Schrift- und Achsenfarbe werden die im [Style-Guide der Stadt Winterthur](https://company-3300.frontify.com/d/QZBOhSgwAulx/stadt-winterthur-style-guide?#/grundelemente/2-farben/) definierten Grundfarben verwendet.
+Für bestimmte Elemente wie Schrift- und Achsenfarbe werden die im [CD-Manual](https://stadt.winterthur.ch/organisation/verwaltung-departemente/stadtkanzlei/kommunikation-stadt-winterthur/corporate-design-und-logo-stadt-winterthur) definierten Grundfarben verwendet. Den Styleguide der Website [stadt.winterthur.ch](https://stadt.winterthur.ch) auf Figma können Sie per E-Mail an [internetportal@win.ch](mailto:internetportal@win.ch) anfordern.
 
 
 # [Kategorische Farbpalette](/qualitative-colors)
